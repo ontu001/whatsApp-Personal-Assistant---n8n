@@ -19,7 +19,7 @@
       "webhookId": "03bc689e-1e63-4aaf-9c75-4eb40cd03290",
       "credentials": {
         "whatsAppTriggerApi": {
-          "id": "y7OjegSUh5Zbu8GA",
+          "id": "xyz",
           "name": "Personal"
         }
       }
@@ -41,7 +41,7 @@
       "webhookId": "bac94cf8-6f61-4306-b10e-2cc0fe530d18",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -71,7 +71,7 @@
       "name": "Analyze an image",
       "credentials": {
         "googlePalmApi": {
-          "id": "DsSz42cuvmsU4Zvw",
+          "id": "xyzz",
           "name": "personal"
         }
       }
@@ -223,7 +223,7 @@
       "name": "Google Gemini Chat Model",
       "credentials": {
         "googlePalmApi": {
-          "id": "DsSz42cuvmsU4Zvw",
+          "id": "xyzz",
           "name": "personal"
         }
       }
@@ -259,7 +259,7 @@
       "webhookId": "417f0ca3-9b2f-4992-beb3-06b1790b6d19",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -287,7 +287,7 @@
       "name": "Analyze audio",
       "credentials": {
         "googlePalmApi": {
-          "id": "DsSz42cuvmsU4Zvw",
+          "id": "xyzz",
           "name": "personal"
         }
       }
@@ -353,7 +353,7 @@
       "name": "Google Gemini Chat Model1",
       "credentials": {
         "googlePalmApi": {
-          "id": "DsSz42cuvmsU4Zvw",
+          "id": "xyzz",
           "name": "personal"
         }
       }
@@ -406,7 +406,7 @@
       "webhookId": "e03c174b-2ee1-4bdc-aed1-34c51a8f2515",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -457,7 +457,7 @@
       "name": "Analyze video",
       "credentials": {
         "googlePalmApi": {
-          "id": "DsSz42cuvmsU4Zvw",
+          "id": "xyzz",
           "name": "personal"
         }
       }
@@ -481,7 +481,7 @@
       "webhookId": "53c9270b-d338-499d-92cd-a0196834708b",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -505,7 +505,7 @@
       "webhookId": "53c9270b-d338-499d-92cd-a0196834708b",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -529,7 +529,7 @@
       "webhookId": "53c9270b-d338-499d-92cd-a0196834708b",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
@@ -553,7 +553,7 @@
       "webhookId": "53c9270b-d338-499d-92cd-a0196834708b",
       "credentials": {
         "whatsAppApi": {
-          "id": "Zlnr1KCEFkB9Jn7p",
+          "id": "xyzz",
           "name": "Media Download Personal"
         }
       }
